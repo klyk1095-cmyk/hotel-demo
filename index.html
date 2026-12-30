@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Отель Гранд Центр | Официальный сайт бронирования</title>
+  <meta name="description" content="Отель в центре города. Номера, услуги, онлайн-бронирование.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#" class="logo">Гранд<span>Центр</span></a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home">Главная</a>
+        <a href="#about">О отеле</a>
+        <a href="#rooms">Номера</a>
+        <a href="#services">Услуги</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="tel:+74950000000" class="nav-phone"><i class="fas fa-phone"></i> +7 495 000-00-00</a>
+      <button class="btn btn-accent" onclick="openBooking()">Забронировать</button>
+      <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <span class="badge">Официальный сайт · Без комиссии</span>
+      <h1>Отель Гранд Центр</h1>
+      <p class="hero-sub">Ваш комфортный отель в центре города. Szerokий выбор номеров и высочайший уровень сервиса.</p>
+      <div class="hero-actions">
+        <a href="#rooms" class="btn btn-accent btn-lg">Посмотреть номера</a>
+        <a href="#about" class="btn btn-outline btn-lg">О отеле</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- О отеле -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2 class="section-title">О нашем отеле</h2>
+        <p>Отель «Гранд Центр» расположен в историческом центре города, всего в нескольких минутах ходьбы от главных достопримечательностей и делового района.</p>
+        <p>Мы предлагаем комфортные номера различных категорий, вкусный завтрак «шведский стол» и внимательный персонал, готовый помочь в любое время суток.</p>
+        <ul class="features-list">
+          <li><i class="fas fa-check-circle"></i> Бесплатный Wi-Fi во всех зонах</li>
+          <li><i class="fas fa-check-circle"></i> Завтрак включён в тариф</li>
+          <li><i class="fas fa-check-circle"></i> Парковка для гостей</li>
+          <li><i class="fas fa-check-circle"></i> Ресепшен 24/7</li>
+        </ul>
+      </div>
+      <div class="about-image">
+        <div class="about-img-placeholder">
+  <div class="photo-emoji">🏨</div>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Номера -->
+  <section class="rooms" id="rooms">
+    <div class="container">
+      <h2 class="section-title">Номера и апартаменты</h2>
+      <p class="section-sub">Выберите подходящий номер для вашего пребывания</p>
+      <div class="rooms-grid" id="roomsGrid">
+        <!-- заполняется скриптом -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">Услуги отеля</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-wifi"></i></div>
+          <h3>Бесплатный Wi-Fi</h3>
+          <p>Высокоскоростной интернет в каждом номере и в лобби.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-coffee"></i></div>
+          <h3>Завтрак «шведский стол»</h3>
+          <p>Свежие блюда каждый день с 7:00 до 11:00.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-parking"></i></div>
+          <h3>Парковка</h3>
+          <p>Бесплатная охраняемая парковка на территории отеля.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-concierge-bell"></i></div>
+          <h3>Ресепшен 24/7</h3>
+          <p>Круглосуточная стойка регистрации и консьерж-сервис.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="section-title">Контакты</h2>
+        <p class="contact-desc">Задавайте вопросы — мы ответим в кратчайшие сроки.</p>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div><strong>Адрес</strong><br>ул. Центральная, д. 25, центр города</div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div><strong>Телефон</strong><br><a href="tel:+74950000000">+7 495 000-00-00</a></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div><strong>Email</strong><br><a href="mailto:book@grandcenter.ru">book@grandcenter.ru</a></div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form">
+          <div class="form-group">
+            <label>Имя</label>
+            <input type="text" placeholder="Иван Иванов" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="ivan@mail.com" required>
+          </div>
+          <div class="form-group">
+            <label>Сообщение</label>
+            <textarea placeholder="Ваш вопрос..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent btn-lg">Отправить заявку</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">Гранд<span>Центр</span></div>
+      <p class="footer-copy">&copy; 2026 Отель Гранд Центр. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <!-- Модальное окно бронирования -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" onclick="closeBooking()"></div>
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeBooking()">&times;</button>
+      <h2 class="modal-title">Бронирование номера</h2>
+      <form id="bookingForm" class="booking-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Дата заезда</label>
+            <input type="date" name="checkin" required>
+          </div>
+          <div class="form-group">
+            <label>Дата выезда</label>
+            <input type="date" name="checkout" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Номер</label>
+            <select name="room" id="modalRoomSelect" required>
+              <option value="">Выберите номер…</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Гостей</label>
+            <select name="guests" required>
+              <option value="1">1 гость</option>
+              <option value="2" selected>2 гостя</option>
+              <option value="3">3 гостя</option>
+              <option value="4">4 гостя</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Ваше имя</label>
+          <input type="text" name="name" placeholder="Иван Иванов" required>
+        </div>
+        <div class="form-group">
+          <label>Телефон</label>
+          <input type="tel" name="phone" placeholder="+7 999 000-00-00" required>
+        </div>
+        <div class="form-group">
+          <label>Комментарий</label>
+          <textarea name="comment" rows="3" placeholder="Пожелания по номеру..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-accent btn-lg btn-block">Оформить бронирование</button>
+      </form>
+      <p class="modal-note">Бронь подтверждается звонком администратора.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
